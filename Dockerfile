@@ -1,4 +1,4 @@
-FROM rust:1.100.0 as rust
+FROM rust:1.100.1 as rust
 
 RUN rustup component add clippy rustfmt
 WORKDIR /app
